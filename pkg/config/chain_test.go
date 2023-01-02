@@ -3,7 +3,7 @@ package config
 import (
 	"testing"
 
-	"go-microservice-tutorial/logger-service/pkg/config/mocks"
+	"github.com/sachinms27/go-dig-lookup-svc/pkg/config/mocks"
 )
 
 func TestEmptyChain(t *testing.T) {

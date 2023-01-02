@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/mock"
 
-	"go-microservice-tutorial/logger-service/pkg/log"
+	"github.com/sachinms27/go-dig-lookup-svc/pkg/log"
 )
 
 // MockLogger provides a mock logger implementation
