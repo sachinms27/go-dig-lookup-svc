@@ -19,6 +19,6 @@
     "hosts.refresh.interval.seconds": "5"
   },
   "secrets": {
-    "cache.redis.password": ""
+    "cache.redis.password": "password"
   }
 }
