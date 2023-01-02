@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "app.grpc.port": "5001",
+    "sys.logging.mode": "dev",
+    "cache.memory.size": "100",
+    "cache.backend.type": "redis",
+    "cache.redis.host": "localhost",
+    "cache.redis.port": "6379",
+    "resolver.domain.nameserver.files": "./etc/apple.china.conf;./etc/google.china.conf",
+    "resolver.conf.file": "./etc/resolv.conf",
+    "resolver.default.timeout.seconds": "5",
+    "resolver.concurrent.recursive.interval.milliseconds": "200",
+    "resolver.edns0.enable": true,
+    "hosts.file.enable": false,
+    "hosts.file.name": "/etc/hosts",
+    "hosts.redis.enable": false,
+    "hosts.redis.key": "go-dig:etc-hosts",
+    "hosts.ttl.seconds": "600",
+    "hosts.refresh.interval.seconds": "5"
+  },
+  "secrets": {
+    "cache.redis.password": "password"
+  }
+}

@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+package types;
+
+option go_package = "./pkg/types";
+
+import "google/protobuf/struct.proto";
+
+enum RECORDTYPE {
+  UNSPECIFIED  = 0;
+  A            = 1;
+  AAAA         = 2;
+  ANY          = 3;
+  CAA          = 4;
+  CNAME        = 5;
+  DNSKEY       = 6;
+  DS           = 7;
+  MX           = 8;
+  NS           = 9;
+  PTR          = 10;
+  SOA          = 11;
+  SRV          = 12;
+  TLSA         = 13;
+  TSIG         = 14;
+  TXT          = 15;
+}
+
+message DnsQuestion {
+  string Name = 1;
+  string Type = 2;
+  string Class = 3;
+}
+
+message DnsAnswer {
+  string type = 1;
+  uint32 ttl = 2;
+  google.protobuf.Struct data = 3;
+}
+
+message DnsRequest {
+  string domain_name = 1;
+  RECORDTYPE type = 2;
+}
+
+message DnsResponse {
+  string raw_response = 1;
+  uint32 id = 2;
+  string opcode = 3;
+  string rcode = 4;
+  string flags = 5;
+  string is_update = 6;
+  repeated DnsQuestion questions = 7;
+  repeated DnsAnswer answers = 8;
+}
+
+service DnsService {
+  rpc Lookup(DnsRequest) returns (DnsResponse);
+}
