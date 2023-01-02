@@ -8,7 +8,6 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/sachinms27/go-dig-lookup-svc/docs"
 	logger "github.com/sachinms27/go-dig-lookup-svc/pkg/log"
 )
 
@@ -20,8 +19,6 @@ const (
 )
 
 func main() {
-	docs.SwaggerInfo.Version = version
-
 	//Detect app configuration
 	cfg := config.Detect()
 
